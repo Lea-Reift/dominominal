@@ -1,9 +1,9 @@
 {
-    "version": "0.1.53",
+    "version": "0.1.54",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbDc5OEU0K1NrTFFrQktnZ2hCcUw4Q0hYN001STVwV3o3QjdzQ21LdDNVcXBWT3JZRFRqdmFsdmRkVUlXdHRmMWo5d01kc3ZJb0dNalZKUEo3aitkYzhlZyswcCt0SXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MjA2Njg2CWZpbGU6RG9taW5vbWluYWxfMC4xLjUzX3g2NC1zZXR1cC5leGUKbUQxWlE0M3lLbGRPMTFSY0xHSVArM2wyZ2ZDWGJ4aFg5UjFNNVo5Si95bC96RGNTSWRrYkFzV2hpSWJYTEhCMngweW0wcjVEMnM5Q3hFcU5kNzIyQ3c9PQo=",
-            "url": "https://github.com/Lea-Reift/dominominal/releases/download/v0.1.53/Dominominal_0.1.53_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbDc5OEU0K1NrTFIycGdzWFRFWDlNaGVIRnNqQXNnMkk1REErWkJ0MUt1SjRHY2VaNWRVbGo2YWVtZ2QrOE5RZUVPWElCVFE3YVhWZVlxRnVkOHErdmtPYjVvM1k2cGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYyMDc2CWZpbGU6RG9taW5vbWluYWxfMC4xLjU0X3g2NC1zZXR1cC5leGUKM3dpWTVRN2Q0NFdyamNEajh3bkUrUXlWZlUzMnhUT21KOGpXVGZDbXI2U1lGT0h5c3RWa1F0YVZhWUxkRDAvWUZvYjdRQ3paTkp4ZlhRbTdaY29kQ2c9PQo=",
+            "url": "https://github.com/Lea-Reift/dominominal/releases/download/v0.1.54/Dominominal_0.1.54_x64-setup.exe"
         }
     }
 }
